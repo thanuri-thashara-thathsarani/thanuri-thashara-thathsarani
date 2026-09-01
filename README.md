@@ -57,5 +57,5 @@ Victoria University
 
 ## 📫 Connect With Me
 
-- LinkedIn: Thanuri Thathsarani [https://www.linkedin.com/in/thanuri-thathsarani-42b73642b]
+- LinkedIn: [Thanuri Thathsarani] (https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)
 - GitHub: You're already here! 😄
