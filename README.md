@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Thanuri 👋
 
-<!--
-**thanuri-thashara-thathsarani/thanuri-thashara-thathsarani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cyber Security Undergraduate  
+💻 Bachelor of Information Technology  
+🔐 Interested in Offensive Security, Digital Forensics & Security Analytics
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming & Web Development
+- Python
+- R
+- JavaScript
+- HTML & CSS
+- React
+- Node.js
+- Express.js
+- MySQL
+
+### Cybersecurity
+- Network Security
+- Ethical Hacking
+- Digital Forensics
+- Security Analysis
+- Linux
+
+### Tools & Platforms
+- Git & GitHub
+- Visual Studio Code
+- Kali Linux
+
+## 🚀 Projects
+
+### TechHive Software Solutions
+
+A full-stack technology services web application developed as a university group project.
+
+**Technologies:** React, Vite, Node.js, Express.js and MySQL
+
+**Features:**
+- Services catalogue
+- Customer booking workflow
+- Booking confirmation
+- Contact/enquiry system
+- Administrative dashboard
+
+## 🎯 Currently Learning
+
+- Offensive Security
+- Digital Forensics / DFIR
+- Network Security
+- Security Analytics
+
+## 📚 Education
+
+**Bachelor of Information Technology: Major in Cyber Security**  
+Victoria University
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/thanuri-thathsarani-42b73642b
+- GitHub: You're already here! 😄
