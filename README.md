@@ -10,7 +10,7 @@
 
 ### 💻 Programming & Web Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=py,r,js,html,css,react,nodejs,express,mysql&perline=5](https://skillicons.dev/icons?i=py,r,js,html,css,react,nodejs,express,mysql\&perline=5)" /> \</p>
+![Programming & Web Development](https://skillicons.dev/icons?i=py,r,js,html,css,react,nodejs,express,mysql&perline=5)
 
 ### 🔐 Cybersecurity
 
@@ -22,7 +22,7 @@
 
 ### ⚙️ Tools & Platforms
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,kali,linux&perline=5](https://skillicons.dev/icons?i=git,github,vscode,kali,linux\&perline=5)" /> \</p>
+![Tools & Platforms](https://skillicons.dev/icons?i=git,github,vscode,kali,linux&perline=5)
 
 ---
 
@@ -62,14 +62,9 @@ Victoria University
 
 ## 📫 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/thanuri-thathsarani-42b73642b](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/thanuri-thashara-thathsarani](https://github.com/thanuri-thashara-thathsarani)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/thanuri-thashara-thathsarani)
 
 ---
 
