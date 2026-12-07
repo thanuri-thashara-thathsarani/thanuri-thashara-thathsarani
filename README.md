@@ -1,7 +1,9 @@
 # Hi, I'm Thanuri 👋
 
 🎓 Cyber Security Undergraduate
+
 💻 Bachelor of Information Technology
+
 🔐 Interested in Offensive Security, Digital Forensics & Security Analytics
 
 ---
