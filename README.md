@@ -73,16 +73,9 @@ Victoria University
 
 ## 📫 Connect With Me
 
-## 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b) **[Thanuri Thathsarani](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)
-
-**Thanuri Thathsarani**
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thanuri-thashara-thathsarani)
-
-**@thanuri-thashara-thathsarani**
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/thanuri-thashara-thathsarani) **[@thanuri-thashara-thathsarani](https://github.com/thanuri-thashara-thathsarani)**
 ---
 
 ⭐ *Always learning, exploring and building in the world of cybersecurity!*
