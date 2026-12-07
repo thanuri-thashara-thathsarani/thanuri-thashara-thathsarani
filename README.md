@@ -12,8 +12,6 @@
 
 ### 💻 Programming & Web Development
 
-### 💻 Programming & Web Development
-
 | | | |
 |:---:|:---:|:---:|
 | ![Python](https://skillicons.dev/icons?i=py) | ![R](https://skillicons.dev/icons?i=r) | ![JavaScript](https://skillicons.dev/icons?i=js) |
@@ -33,13 +31,12 @@
 
 ### ⚙️ Tools & Platforms
 
-### ⚙️ Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+| | | |
+|:---:|:---:|:---:|
+| ![Git](https://skillicons.dev/icons?i=git) | ![GitHub](https://skillicons.dev/icons?i=github) | ![VS Code](https://skillicons.dev/icons?i=vscode) |
+| **Git** | **GitHub** | **Visual Studio Code** |
+| ![Kali Linux](https://skillicons.dev/icons?i=kali) | ![Linux](https://skillicons.dev/icons?i=linux) | |
+| **Kali Linux** | **Linux** | |
 
 ---
 
