@@ -73,9 +73,15 @@ Victoria University
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)
+## 📫 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/thanuri-thashara-thathsarani)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanuri-thathsarani-42b73642b)
+
+**Thanuri Thathsarani**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thanuri-thashara-thathsarani)
+
+**@thanuri-thashara-thathsarani**
 
 ---
 
