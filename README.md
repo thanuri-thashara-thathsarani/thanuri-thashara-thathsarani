@@ -31,12 +31,11 @@
 
 ### ⚙️ Tools & Platforms
 
-| | | |
-|:---:|:---:|:---:|
-| ![Git](https://skillicons.dev/icons?i=git) | ![GitHub](https://skillicons.dev/icons?i=github) | ![VS Code](https://skillicons.dev/icons?i=vscode) |
-| **Git** | **GitHub** | **Visual Studio Code** |
-| ![Kali Linux](https://skillicons.dev/icons?i=kali) | ![Linux](https://skillicons.dev/icons?i=linux) | |
-| **Kali Linux** | **Linux** | |
+### ⚙️ Tools & Platforms
+
+| | | | | |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Git](https://skillicons.dev/icons?i=git)<br>**Git** | ![GitHub](https://skillicons.dev/icons?i=github)<br>**GitHub** | ![VS Code](https://skillicons.dev/icons?i=vscode)<br>**Visual Studio Code** | ![Kali](https://skillicons.dev/icons?i=kali)<br>**Kali Linux** | ![Linux](https://skillicons.dev/icons?i=linux)<br>**Linux** |
 
 ---
 
