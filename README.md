@@ -31,8 +31,6 @@
 
 ### ⚙️ Tools & Platforms
 
-### ⚙️ Tools & Platforms
-
 | | | | | |
 |:---:|:---:|:---:|:---:|:---:|
 | ![Git](https://skillicons.dev/icons?i=git)<br>**Git** | ![GitHub](https://skillicons.dev/icons?i=github)<br>**GitHub** | ![VS Code](https://skillicons.dev/icons?i=vscode)<br>**Visual Studio Code** | ![Kali](https://skillicons.dev/icons?i=kali)<br>**Kali Linux** | ![Linux](https://skillicons.dev/icons?i=linux)<br>**Linux** |
