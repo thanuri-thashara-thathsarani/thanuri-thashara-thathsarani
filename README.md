@@ -14,7 +14,7 @@
 
 | | | | | |
 |:---:|:---:|:---:|:---:|:---:|
-| ![Python](https://skillicons.dev/icons?i=py)<br>**Python** | ![R](https://skillicons.dev/icons?i=r)<br>**R** | ![JavaScript](https://skillicons.dev/icons?i=js)<br>**JavaScript** | ![HTML](https://skillicons.dev/icons?i=html)<br>**HTML5** | ![CSS](https://skillicons.dev/icons?i=css)<br>**CSS** |
+| ![Python](https://skillicons.dev/icons?i=py)<br>**Python** | ![R](https://skillicons.dev/icons?i=r)<br>**R** | ![JavaScript](https://skillicons.dev/icons?i=js)<br>**JavaScript** | ![HTML](https://skillicons.dev/icons?i=html)<br>**HTML** | ![CSS](https://skillicons.dev/icons?i=css)<br>**CSS** |
 | ![React](https://skillicons.dev/icons?i=react)<br>**React** | ![Node.js](https://skillicons.dev/icons?i=nodejs)<br>**Node.js** | ![Express](https://skillicons.dev/icons?i=express)<br>**Express.js** | ![MySQL](https://skillicons.dev/icons?i=mysql)<br>**MySQL** | 
 
 ### 🔐 Cybersecurity
